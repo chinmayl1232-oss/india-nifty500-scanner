@@ -1,402 +1,321 @@
 {
- "updated": "2026-12-19 12:21 UTC",
+ "updated": "2026-12-26 11:50 UTC",
  "universe": "Nifty 500 (NSE)",
- "count": 44,
+ "count": 35,
  "results": [
   {
-   "ticker": "APARINDS.NS",
-   "name": "Apar Industries Ltd.",
-   "price": 16113.0,
-   "ema10": 15384.79,
-   "ema20": 15375.3,
-   "ema40": 14382.24,
-   "weeks_since_cross": 0
+   "ticker": "BIOCON.NS",
+   "name": "Biocon Ltd.",
+   "price": 418.9,
+   "ema10": 391.6,
+   "ema20": 387.55,
+   "ema40": 387.0,
+   "weeks_since_cross": 1
   },
   {
    "ticker": "ENDURANCE.NS",
    "name": "Endurance Technologies Ltd.",
-   "price": 2919.7,
-   "ema10": 2636.11,
-   "ema20": 2615.08,
-   "ema40": 2599.13,
-   "weeks_since_cross": 0
+   "price": 2856.7,
+   "ema10": 2677.05,
+   "ema20": 2638.58,
+   "ema40": 2611.95,
+   "weeks_since_cross": 1
   },
   {
    "ticker": "MTARTECH.NS",
    "name": "MTAR Technologies Ltd.",
-   "price": 7172.0,
-   "ema10": 6693.88,
-   "ema20": 6646.54,
-   "ema40": 6123.51,
-   "weeks_since_cross": 0
+   "price": 7366.5,
+   "ema10": 6817.0,
+   "ema20": 6715.58,
+   "ema40": 6184.4,
+   "weeks_since_cross": 1
   },
   {
    "ticker": "PARADEEP.NS",
    "name": "Paradeep Phosphates Ltd.",
-   "price": 155.7,
-   "ema10": 143.53,
-   "ema20": 143.04,
-   "ema40": 141.86,
-   "weeks_since_cross": 0
+   "price": 144.92,
+   "ema10": 143.86,
+   "ema20": 143.26,
+   "ema40": 142.03,
+   "weeks_since_cross": 1
+  },
+  {
+   "ticker": "POLYMED.NS",
+   "name": "Poly Medicure Ltd.",
+   "price": 1970.3,
+   "ema10": 1699.12,
+   "ema20": 1661.05,
+   "ema40": 1653.77,
+   "weeks_since_cross": 1
   },
   {
    "ticker": "ENRIN.NS",
    "name": "Siemens Energy India Ltd.",
-   "price": 3429.0,
-   "ema10": 3200.79,
-   "ema20": 3184.29,
-   "ema40": 3163.7,
-   "weeks_since_cross": 0
+   "price": 3320.2,
+   "ema10": 3222.5,
+   "ema20": 3197.23,
+   "ema40": 3171.33,
+   "weeks_since_cross": 1
   },
   {
    "ticker": "TATACOMM.NS",
    "name": "Tata Communications Ltd.",
-   "price": 1778.0,
-   "ema10": 1738.36,
-   "ema20": 1734.44,
-   "ema40": 1725.31,
-   "weeks_since_cross": 0
+   "price": 1715.2,
+   "ema10": 1736.05,
+   "ema20": 1733.71,
+   "ema40": 1725.42,
+   "weeks_since_cross": 1
+  },
+  {
+   "ticker": "BEL.NS",
+   "name": "Bharat Electronics Ltd.",
+   "price": 412.4,
+   "ema10": 407.25,
+   "ema20": 403.9,
+   "ema40": 403.8,
+   "weeks_since_cross": 2
   },
   {
    "ticker": "CEATLTD.NS",
    "name": "Ceat Ltd.",
-   "price": 3561.2,
-   "ema10": 3494.66,
-   "ema20": 3458.78,
-   "ema40": 3457.32,
-   "weeks_since_cross": 1
+   "price": 3527.9,
+   "ema10": 3499.75,
+   "ema20": 3464.81,
+   "ema40": 3460.47,
+   "weeks_since_cross": 2
   },
   {
    "ticker": "CHOICEIN.NS",
    "name": "Choice International Ltd.",
-   "price": 389.0,
-   "ema10": 378.05,
-   "ema20": 376.13,
-   "ema40": 372.98,
-   "weeks_since_cross": 1
+   "price": 366.15,
+   "ema10": 376.15,
+   "ema20": 375.33,
+   "ema40": 372.72,
+   "weeks_since_cross": 2
   },
   {
    "ticker": "DELHIVERY.NS",
    "name": "Delhivery Ltd.",
-   "price": 472.7,
-   "ema10": 448.14,
-   "ema20": 443.71,
-   "ema40": 441.52,
-   "weeks_since_cross": 1
+   "price": 459.15,
+   "ema10": 450.14,
+   "ema20": 445.18,
+   "ema40": 442.38,
+   "weeks_since_cross": 2
   },
   {
    "ticker": "EMBASSY.NS",
    "name": "EMBASSY OFFICE PARKS REIT",
-   "price": 421.79,
-   "ema10": 424.29,
-   "ema20": 424.14,
-   "ema40": 419.5,
-   "weeks_since_cross": 1
+   "price": 426.69,
+   "ema10": 424.73,
+   "ema20": 424.38,
+   "ema40": 419.85,
+   "weeks_since_cross": 2
   },
   {
    "ticker": "GRASIM.NS",
    "name": "Grasim Industries Ltd.",
-   "price": 3136.8,
-   "ema10": 3094.99,
-   "ema20": 3087.15,
-   "ema40": 3035.27,
-   "weeks_since_cross": 1
+   "price": 3123.4,
+   "ema10": 3100.16,
+   "ema20": 3090.61,
+   "ema40": 3039.57,
+   "weeks_since_cross": 2
   },
   {
    "ticker": "INDUSINDBK.NS",
    "name": "IndusInd Bank Ltd.",
-   "price": 1015.45,
-   "ema10": 949.36,
-   "ema20": 940.63,
-   "ema40": 928.6,
-   "weeks_since_cross": 1
+   "price": 1015.2,
+   "ema10": 961.33,
+   "ema20": 947.73,
+   "ema40": 932.82,
+   "weeks_since_cross": 2
   },
   {
    "ticker": "ABB.NS",
    "name": "ABB India Ltd.",
-   "price": 7507.5,
-   "ema10": 7146.53,
-   "ema20": 7053.07,
-   "ema40": 6829.72,
-   "weeks_since_cross": 2
+   "price": 7570.0,
+   "ema10": 7223.52,
+   "ema20": 7102.3,
+   "ema40": 6865.83,
+   "weeks_since_cross": 3
   },
   {
    "ticker": "ASTERDM.NS",
    "name": "Aster DM Quality Care Ltd.",
-   "price": 886.0,
-   "ema10": 776.11,
-   "ema20": 760.18,
-   "ema40": 736.93,
-   "weeks_since_cross": 2
+   "price": 875.05,
+   "ema10": 793.21,
+   "ema20": 770.6,
+   "ema40": 743.38,
+   "weeks_since_cross": 3
   },
   {
    "ticker": "DATAPATTNS.NS",
    "name": "Data Patterns (India) Ltd.",
-   "price": 5095.0,
-   "ema10": 4444.19,
-   "ema20": 4327.99,
-   "ema40": 4083.37,
-   "weeks_since_cross": 2
+   "price": 5225.6,
+   "ema10": 4586.26,
+   "ema20": 4413.48,
+   "ema40": 4139.09,
+   "weeks_since_cross": 3
   },
   {
    "ticker": "DEEPAKFERT.NS",
    "name": "Deepak Fertilisers & Petrochemicals Corp. Ltd.",
-   "price": 1420.1,
-   "ema10": 1386.43,
-   "ema20": 1371.58,
-   "ema40": 1352.82,
-   "weeks_since_cross": 2
+   "price": 1337.8,
+   "ema10": 1377.68,
+   "ema20": 1368.42,
+   "ema40": 1352.11,
+   "weeks_since_cross": 3
   },
   {
    "ticker": "EIHOTEL.NS",
    "name": "EIH Ltd.",
-   "price": 365.0,
-   "ema10": 334.89,
-   "ema20": 323.56,
-   "ema40": 322.75,
-   "weeks_since_cross": 2
+   "price": 347.7,
+   "ema10": 336.9,
+   "ema20": 325.68,
+   "ema40": 323.87,
+   "weeks_since_cross": 3
   },
   {
-   "ticker": "J&KBANK.NS",
-   "name": "Jammu & Kashmir Bank Ltd.",
-   "price": 140.95,
-   "ema10": 143.11,
-   "ema20": 143.03,
-   "ema40": 139.2,
-   "weeks_since_cross": 2
+   "ticker": "HDFCBANK.NS",
+   "name": "HDFC Bank Ltd.",
+   "price": 859.8,
+   "ema10": 827.12,
+   "ema20": 798.89,
+   "ema40": 798.27,
+   "weeks_since_cross": 3
+  },
+  {
+   "ticker": "KFINTECH.NS",
+   "name": "Kfin Technologies Ltd.",
+   "price": 964.35,
+   "ema10": 954.26,
+   "ema20": 932.95,
+   "ema40": 931.96,
+   "weeks_since_cross": 3
   },
   {
    "ticker": "KIMS.NS",
    "name": "Krishna Institute of Medical Sciences Ltd.",
-   "price": 764.0,
-   "ema10": 754.91,
-   "ema20": 753.21,
-   "ema40": 742.46,
-   "weeks_since_cross": 2
+   "price": 746.4,
+   "ema10": 753.21,
+   "ema20": 752.48,
+   "ema40": 742.6,
+   "weeks_since_cross": 3
+  },
+  {
+   "ticker": "MSUMI.NS",
+   "name": "Motherson Sumi Wiring India Ltd.",
+   "price": 42.09,
+   "ema10": 40.33,
+   "ema20": 39.33,
+   "ema40": 39.33,
+   "weeks_since_cross": 3
+  },
+  {
+   "ticker": "TATACONSUM.NS",
+   "name": "Tata Consumer Products Ltd.",
+   "price": 1140.0,
+   "ema10": 1110.75,
+   "ema20": 1087.91,
+   "ema40": 1085.36,
+   "weeks_since_cross": 3
   },
   {
    "ticker": "ANURAS.NS",
    "name": "Anupam Rasayan India Ltd.",
-   "price": 1437.5,
-   "ema10": 1321.32,
-   "ema20": 1280.35,
-   "ema40": 1253.36,
-   "weeks_since_cross": 3
+   "price": 1331.3,
+   "ema10": 1322.3,
+   "ema20": 1284.72,
+   "ema40": 1256.9,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "BALKRISIND.NS",
    "name": "Balkrishna Industries Ltd.",
-   "price": 2430.2,
-   "ema10": 2311.98,
-   "ema20": 2271.42,
-   "ema40": 2267.21,
-   "weeks_since_cross": 3
+   "price": 2267.3,
+   "ema10": 2304.57,
+   "ema20": 2271.44,
+   "ema40": 2267.44,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "BELRISE.NS",
    "name": "Belrise Industries Ltd.",
-   "price": 241.74,
-   "ema10": 233.54,
-   "ema20": 230.49,
-   "ema40": 219.48,
-   "weeks_since_cross": 3
+   "price": 294.64,
+   "ema10": 244.72,
+   "ema20": 236.64,
+   "ema40": 223.16,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "CANBK.NS",
    "name": "Canara Bank",
-   "price": 129.55,
-   "ema10": 129.3,
-   "ema20": 127.99,
-   "ema40": 127.67,
-   "weeks_since_cross": 3
+   "price": 123.74,
+   "ema10": 128.29,
+   "ema20": 127.59,
+   "ema40": 127.48,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "CIPLA.NS",
    "name": "Cipla Ltd.",
-   "price": 1589.5,
-   "ema10": 1453.79,
-   "ema20": 1423.83,
-   "ema40": 1409.48,
-   "weeks_since_cross": 3
+   "price": 1536.6,
+   "ema10": 1468.84,
+   "ema20": 1434.57,
+   "ema40": 1415.68,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "HDFCAMC.NS",
    "name": "HDFC Asset Management Company Ltd.",
-   "price": 2700.0,
-   "ema10": 2601.22,
-   "ema20": 2560.1,
-   "ema40": 2545.54,
-   "weeks_since_cross": 3
+   "price": 2620.0,
+   "ema10": 2604.64,
+   "ema20": 2565.8,
+   "ema40": 2549.17,
+   "weeks_since_cross": 4
+  },
+  {
+   "ticker": "HINDPETRO.NS",
+   "name": "Hindustan Petroleum Corporation Ltd.",
+   "price": 393.2,
+   "ema10": 381.21,
+   "ema20": 373.98,
+   "ema40": 373.04,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "ITCHOTELS.NS",
    "name": "ITC Hotels Ltd.",
-   "price": 198.75,
-   "ema10": 184.67,
-   "ema20": 176.65,
-   "ema40": 174.33,
-   "weeks_since_cross": 3
+   "price": 195.81,
+   "ema10": 186.87,
+   "ema20": 178.58,
+   "ema40": 175.43,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "M&M.NS",
    "name": "Mahindra & Mahindra Ltd.",
-   "price": 3462.0,
-   "ema10": 3322.1,
-   "ema20": 3246.67,
-   "ema40": 3220.95,
-   "weeks_since_cross": 3
+   "price": 3442.0,
+   "ema10": 3343.9,
+   "ema20": 3265.27,
+   "ema40": 3231.74,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "NH.NS",
    "name": "Narayana Hrudayalaya Ltd.",
-   "price": 2117.6,
-   "ema10": 1963.42,
-   "ema20": 1913.28,
-   "ema40": 1876.13,
-   "weeks_since_cross": 3
+   "price": 1967.2,
+   "ema10": 1963.85,
+   "ema20": 1918.27,
+   "ema40": 1880.49,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "ZENTEC.NS",
    "name": "Zen Technologies Ltd.",
-   "price": 1870.0,
-   "ema10": 1798.8,
-   "ema20": 1749.98,
-   "ema40": 1693.47,
-   "weeks_since_cross": 3
-  },
-  {
-   "ticker": "360ONE.NS",
-   "name": "360 ONE WAM Ltd.",
-   "price": 1265.0,
-   "ema10": 1185.35,
-   "ema20": 1148.09,
-   "ema40": 1120.13,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "APOLLOHOSP.NS",
-   "name": "Apollo Hospitals Enterprise Ltd.",
-   "price": 9628.0,
-   "ema10": 9005.08,
-   "ema20": 8773.05,
-   "ema40": 8470.71,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "BANKBARODA.NS",
-   "name": "Bank of Baroda",
-   "price": 303.0,
-   "ema10": 275.77,
-   "ema20": 264.53,
-   "ema40": 260.0,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "BANKINDIA.NS",
-   "name": "Bank of India",
-   "price": 171.99,
-   "ema10": 159.15,
-   "ema20": 151.64,
-   "ema40": 145.88,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "CDSL.NS",
-   "name": "Central Depository Services (India) Ltd.",
-   "price": 1416.3,
-   "ema10": 1385.98,
-   "ema20": 1361.92,
-   "ema40": 1352.22,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "CHOLAFIN.NS",
-   "name": "Cholamandalam Investment and Finance Company Ltd.",
-   "price": 1760.6,
-   "ema10": 1750.82,
-   "ema20": 1734.42,
-   "ema40": 1704.69,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "FORCEMOT.NS",
-   "name": "Force Motors Ltd.",
-   "price": 25305.0,
-   "ema10": 21306.7,
-   "ema20": 19987.49,
-   "ema40": 19213.43,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "IDFCFIRSTB.NS",
-   "name": "IDFC First Bank Ltd.",
-   "price": 81.47,
-   "ema10": 82.36,
-   "ema20": 81.32,
-   "ema40": 79.44,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "NUVOCO.NS",
-   "name": "Nuvoco Vistas Corporation Ltd.",
-   "price": 335.6,
-   "ema10": 346.15,
-   "ema20": 340.73,
-   "ema40": 338.71,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "OBEROIRLTY.NS",
-   "name": "Oberoi Realty Ltd.",
-   "price": 1840.3,
-   "ema10": 1827.0,
-   "ema20": 1797.82,
-   "ema40": 1759.14,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "PIDILITIND.NS",
-   "name": "Pidilite Industries Ltd.",
-   "price": 1602.3,
-   "ema10": 1575.43,
-   "ema20": 1560.13,
-   "ema40": 1535.94,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "PRIVISCL.NS",
-   "name": "Privi Speciality Chemicals Ltd.",
-   "price": 3984.0,
-   "ema10": 3656.74,
-   "ema20": 3552.43,
-   "ema40": 3388.97,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "SBIN.NS",
-   "name": "State Bank of India",
-   "price": 1112.0,
-   "ema10": 1084.12,
-   "ema20": 1056.28,
-   "ema40": 1029.17,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "SUNPHARMA.NS",
-   "name": "Sun Pharmaceutical Industries Ltd.",
-   "price": 2170.8,
-   "ema10": 1925.62,
-   "ema20": 1888.01,
-   "ema40": 1847.67,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "UNITDSPR.NS",
-   "name": "United Spirits Ltd.",
-   "price": 1435.0,
-   "ema10": 1424.97,
-   "ema20": 1412.38,
-   "ema40": 1395.27,
+   "price": 1895.8,
+   "ema10": 1814.97,
+   "ema20": 1763.02,
+   "ema40": 1702.88,
    "weeks_since_cross": 4
   }
  ]
